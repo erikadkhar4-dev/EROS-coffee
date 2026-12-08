@@ -124,3 +124,4 @@ footer{padding:3rem 6vw;display:flex;justify-content:space-between;align-items:c
   *{animation:none!important;transition:none!important}
   .eyebrow,h1.brand,.meta-row,.cta-row,.reveal{opacity:1;transform:none}
 }
+.reveal{opacity:1 !important;transform:none !important}
